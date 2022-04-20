@@ -8,4 +8,4 @@ CP, gaysex or fart jokes
 
 Any content around topics such as the IRC scene, police activity/chases,
 and we will accept the traditional content typically found these ezines
-as well such as "a/h/p/v/c".
+as well such as "a/h/p/v/c", including ansi and ascii art.
