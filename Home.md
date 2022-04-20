@@ -1,0 +1,11 @@
+Welcome to the zine wiki!
+
+# Submission Ideas
+
+```
+executable DEMO, using unity engine
+scrolling ANSIs 
+
+dumbguy's call for jihad/fatwah
+islamic prayer guide
+```
